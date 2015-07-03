@@ -1,4 +1,4 @@
-Paper outline
+##Paper outline##
 
 ###Figure 1###
 
@@ -8,8 +8,8 @@ The eukaryotic transcriptome is compressible:
 - Percent variance explained vs. number of components. Original and permuted data. (DONE)
 
 To do for thesis:
-- Finish annotating M. musculus PCA metadata.
-- Filter outliers in M. musculus PCA -- these seem to be mostly low input RNA or single cell samples.
+- Finish annotating M. musculus PCA metadata (July 6)
+- Filter outliers in M. musculus PCA -- these seem to be mostly low input RNA or single cell samples (July 6).
 
 ###Figure 2###
 A small number of transcripts are required to accurately reconstruct and prospectively predict the eukaryotic transcriptome:
@@ -20,9 +20,9 @@ A small number of transcripts are required to accurately reconstruct and prospec
 - Connectedness of markers to the rest of the transcriptome.
 
 To do for thesis:
-- Make heatmaps of all data for A. thaliana and M. musculus, original and reconstructed approximation with markers marked. 
-- Perc. var. explained vs. number of genes for A. thaliana and M. musculus.
-- Density maps of prospective performance for A. thaliana and M. musculus.
+- Make heatmaps of all data for A. thaliana and M. musculus, original and reconstructed approximation with markers marked (July 8)
+- Perc. var. explained vs. number of genes for A. thaliana and M. musculus (July 8).
+- Density maps of prospective performance for A. thaliana and M. musculus (July 8).
 
 To additionally do for paper:
 - Prospective performance improvement with increasing number of samples.
@@ -33,7 +33,9 @@ The compressibility of the eukaryotic transcriptome can be leveraged for perform
 - Plot of hypocotyl growth rates, temp response index from markers, TRI from full transcriptome, heat map of full transcriptome with markers.
 
 To do for thesis: 
-- Plot of hypocotyl growth rates, temp response index from markers, TRI from full transcriptome, heat map of full transcriptome with markers.
+- Plot of hypocotyl growth rates, temp response index from markers, TRI from full transcriptome, heat map of full transcriptome with markers (July 14).
+
+July 14 - 21 write.
+Submit July 22.
 
  
-
