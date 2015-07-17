@@ -1,5 +1,10 @@
 ##Paper outline##
 
+### General To Do: ###
+- Standardize quality filtering procedures between A. thaliana and M. musculus and come up with justifications for each step.
+- Bring mouse download up to date. 
+- Bring thaliana download up to date.
+
 ###Figure 1###
 
 The eukaryotic transcriptome is compressible:
