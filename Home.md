@@ -18,6 +18,8 @@ The eukaryotic transcriptome is compressible:
 To do for thesis:
 - Finish annotating M. musculus PCA metadata on preliminary download (of ~11K transcriptomes) (July 15)
 - Filter outliers in M. musculus PCA -- these seem to be mostly low input RNA or single cell samples (DONE).
+- Consider re-classing "spleen" to hematopoetic
+- Consider splitting hematopoietic class into myeloid and lymphoid.
 
 To additionally do for paper:
 - Finish complete mouse download (July 21).
