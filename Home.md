@@ -1,6 +1,7 @@
 ##Paper outline##
 
 ### General To Do: ###
+- Check to see if samples in the south of the mouse PCA are embyronic (e.g. embryonic liver). 
 - Context specific compressions (e.g. brain tissue).
 - Modify marker OMP to include ridge regression after every iteration. This way markers are selected with out of sample performance in mind.
 - Run prospective performance evaluation code up to 500 markers.
