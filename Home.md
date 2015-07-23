@@ -25,6 +25,9 @@ To do for thesis:
 To additionally do for paper:
 - Finish complete mouse download (July 21).
 
+Notes:
+- It seems that the epithelial tissue samples in the embryonic/stem cell/reproductive cluster are cancers. Bring this up in the text?
+
 
 ###Figure 2###
 A small number of transcripts are required to accurately reconstruct and prospectively predict the eukaryotic transcriptome:
