@@ -21,6 +21,7 @@ To do for thesis:
 - Filter outliers in M. musculus PCA -- these seem to be mostly low input RNA or single cell samples (DONE).
 - Consider re-classing "spleen" to hematopoetic
 - Consider splitting hematopoietic class into myeloid and lymphoid.
+- Rename central nervous system to just nervous system
 
 To additionally do for paper:
 - Finish complete mouse download (July 21).
