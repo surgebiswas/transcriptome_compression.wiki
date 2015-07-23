@@ -26,7 +26,7 @@ To additionally do for paper:
 - Finish complete mouse download (July 21).
 
 Notes:
-- It seems that the epithelial tissue samples in the embryonic/stem cell/reproductive cluster are cancers. Bring this up in the text?
+- It seems that the epithelial tissue samples in the embryonic/stem cell/reproductive cluster are cancers. Bring this up in the text? Mark all tumor samples and see if they tend to be more stem-cell like.
 
 
 ###Figure 2###
