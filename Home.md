@@ -63,5 +63,7 @@ Submit Aug 4.
 Discussion points:
 - Properties of hard to predict genes?
 - Improving the decomposition method.
+- Leveraging information from related organisms.
+- Biology of selected markers.
 
  
