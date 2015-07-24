@@ -59,4 +59,9 @@ To do for thesis:
 July 23 - Aug 3 write.
 Submit Aug 4.
 
+
+Discussion points:
+- Properties of hard to predict genes?
+- Improving the decomposition method.
+
  
