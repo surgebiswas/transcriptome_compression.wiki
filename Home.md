@@ -66,6 +66,5 @@ Discussion points:
 - Improving the decomposition method.
 - Leveraging information from related organisms.
 - Biology of selected markers.
-- Mixture of tradict models
-
+- Mixture of tradict models linearly weighted by marker level distance to each.
  
