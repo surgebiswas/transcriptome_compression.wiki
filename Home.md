@@ -48,6 +48,7 @@ To do for thesis:
 To additionally do for paper:
 - Prospective performance improvement with increasing number of samples.
 - Connectedness of markers to the rest of the transcriptome. Functional enrichments for poorly connected genes.
+- Biology of these genes? Connectivity?
 
 ###Figure 3###
 The compressibility of the eukaryotic transcriptome can be leveraged for performing high-throughput screens.
